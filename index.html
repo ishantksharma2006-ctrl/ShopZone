@@ -327,19 +327,7 @@
                     <button class="add-to-cart" onclick="addToCart(${p.id})">Add to Cart</button>
                 </div>
             `).join('');
-
-            renderAdminList();
-        }
-
-        function renderAdminList() {
-            const adminList = document.getElementById('admin-product-list');
-            adminList.innerHTML = products.map(p => `
-                <li>
-                    <span>${p.name} - $${p.price}</span>
-                    <button class="remove-btn" onclick="removeProduct(${p.id})">Remove</button>
-                </li>
-            `).join('');
-        }
+          
 
         function addToCart(productId) {
             const product = products.find(p => p.id === productId);
